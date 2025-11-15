@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    
+    background: linear-gradient(to right,rgb(193, 193, 220),rgb(80, 80, 227));
+}
+.header{
+    border-bottom: 1px solid grey;
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    background:rgba(198, 190, 190, 0.662);
+    backdrop-filter: blur (10px);
+}
+.links{
+    height: 10vh;
+    width: 100%;
+}
+.links ul{
+    color: white;
+    display: flex;
+    height: 10vh;
+    width: 100%;
+    justify-content: space-evenly;
+    align-items: center;
+    list-style: none;
+}
+li a{
+    color: white;
+}
+ul li a{
+    text-decoration: none;
+}
+.container{
+    width: 80%;
+    top: 20%;
+    left: 50%;
+}
+.about{
+    margin-left: 10%;
+}
+
+
+.info{
+    margin-left: 10%;
+}
+.skills{
+    margin-left: 10%;
+}
+
+.percentage .box{
+    background: white;
+    height: 10px;
+    border-radius: 5px;
+    width: 50%;
+}
+.box div{
+    background: blue;
+    height: 10px;
+    
+}
+.HTML{
+    width: 95%;
+}
+.CSS{
+    width: 85%;
+}
+.JAVASCRIPT{
+    width: 80%;
+}
+.PYTHON{
+    width: 85%;
+}
+.DJANGO{
+    width: 80%;
+}
+.SQL{
+    width: 90%;
+}
